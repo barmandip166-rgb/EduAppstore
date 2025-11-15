@@ -607,12 +607,12 @@ const App: React.FC = () => {
   const [userSuggestions, setUserSuggestions] = useState('');
 
   useEffect(() => {
-    fetch('/apps.json')
+    fetch('apps.json')
       .then(res => res.json())
       .then(setApps)
       .catch(err => console.error("Failed to load apps:", err));
 
-    fetch('/updates.json')
+    fetch('updates.json')
       .then(res => res.json())
       .then(setUpdates)
       .catch(err => console.error("Failed to load updates:", err));
